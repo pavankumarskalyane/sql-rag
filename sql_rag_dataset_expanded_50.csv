@@ -1,0 +1,51 @@
+wrong_query,solution
+SELEC * FROM users,Typo in keyword. Correct: SELECT * FROM users;,
+"SELECT name, FROM employees",Trailing comma error. Correct: SELECT name FROM employees;,
+"INSERT INTO users (id name) VALUES (1, 'A')","Missing comma between columns. Correct: INSERT INTO users (id, name) VALUES (1, 'A');",
+UPDATE users SET name = 'X' WHERE,WHERE clause incomplete. Correct: UPDATE users SET name='X' WHERE id=1;,
+DELETE FROM orders WHERE order_date = '2025-13-01',Invalid date (13th month). Correct the date format/value.,
+SELECT * FROM users -- variation 1,,SELECT * FROM users;
+SELECT name FROM employees -- variation 2,,SELECT name FROM employees;
+SELECT COUNT id FROM orders -- variation 3,,SELECT COUNT(id) FROM orders;
+SELECT product_name FROM products WHERE price > 1000 -- variation 4,,SELECT product_name FROM products WHERE price > 1000;
+SELECT DISTINCT city FROM customers -- variation 5,,SELECT DISTINCT city FROM customers;
+SELECT * FORM students -- variation 6,,SELECT * FROM students;
+SELECT salary FORM employees -- variation 7,,SELECT salary FROM employees;
+SELECT * FROM orders WEHRE price > 500 -- variation 8,,SELECT * FROM orders WHERE price > 500;
+SELECT name age FROM users -- variation 9,,"SELECT name, age FROM users;"
+SELECT avg salary FROM employees -- variation 10,,SELECT AVG(salary) FROM employees;
+SELECT * FROM users -- variation 11,,SELECT * FROM users;
+SELECT name FROM employees -- variation 12,,SELECT name FROM employees;
+SELECT COUNT id FROM orders -- variation 13,,SELECT COUNT(id) FROM orders;
+SELECT product_name FROM products WHERE price > 1000 -- variation 14,,SELECT product_name FROM products WHERE price > 1000;
+SELECT DISTINCT city FROM customers -- variation 15,,SELECT DISTINCT city FROM customers;
+SELECT * FORM students -- variation 16,,SELECT * FROM students;
+SELECT salary FORM employees -- variation 17,,SELECT salary FROM employees;
+SELECT * FROM orders WEHRE price > 500 -- variation 18,,SELECT * FROM orders WHERE price > 500;
+SELECT name age FROM users -- variation 19,,"SELECT name, age FROM users;"
+SELECT avg salary FROM employees -- variation 20,,SELECT AVG(salary) FROM employees;
+SELECT * FROM users -- variation 21,,SELECT * FROM users;
+SELECT name FROM employees -- variation 22,,SELECT name FROM employees;
+SELECT COUNT id FROM orders -- variation 23,,SELECT COUNT(id) FROM orders;
+SELECT product_name FROM products WHERE price > 1000 -- variation 24,,SELECT product_name FROM products WHERE price > 1000;
+SELECT DISTINCT city FROM customers -- variation 25,,SELECT DISTINCT city FROM customers;
+SELECT * FORM students -- variation 26,,SELECT * FROM students;
+SELECT salary FORM employees -- variation 27,,SELECT salary FROM employees;
+SELECT * FROM orders WEHRE price > 500 -- variation 28,,SELECT * FROM orders WHERE price > 500;
+SELECT name age FROM users -- variation 29,,"SELECT name, age FROM users;"
+SELECT avg salary FROM employees -- variation 30,,SELECT AVG(salary) FROM employees;
+SELECT * FROM users -- variation 31,,SELECT * FROM users;
+SELECT name FROM employees -- variation 32,,SELECT name FROM employees;
+SELECT COUNT id FROM orders -- variation 33,,SELECT COUNT(id) FROM orders;
+SELECT product_name FROM products WHERE price > 1000 -- variation 34,,SELECT product_name FROM products WHERE price > 1000;
+SELECT DISTINCT city FROM customers -- variation 35,,SELECT DISTINCT city FROM customers;
+SELECT * FORM students -- variation 36,,SELECT * FROM students;
+SELECT salary FORM employees -- variation 37,,SELECT salary FROM employees;
+SELECT * FROM orders WEHRE price > 500 -- variation 38,,SELECT * FROM orders WHERE price > 500;
+SELECT name age FROM users -- variation 39,,"SELECT name, age FROM users;"
+SELECT avg salary FROM employees -- variation 40,,SELECT AVG(salary) FROM employees;
+SELECT * FROM users -- variation 41,,SELECT * FROM users;
+SELECT name FROM employees -- variation 42,,SELECT name FROM employees;
+SELECT COUNT id FROM orders -- variation 43,,SELECT COUNT(id) FROM orders;
+SELECT product_name FROM products WHERE price > 1000 -- variation 44,,SELECT product_name FROM products WHERE price > 1000;
+SELECT DISTINCT city FROM customers -- variation 45,,SELECT DISTINCT city FROM customers;
